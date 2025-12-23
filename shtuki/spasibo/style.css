@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+.shapka {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #d31217;
+    color: white;
+    z-index: 1000;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.shapka ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px calc(50% - 600px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.shapka a {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.image {
+    text-align: center;
+}
+.text {
+    text-align: center;
+    gap: -5px;
+    padding: 20px;
+}
+.image2 {
+    width: 50%;
+    height: 300px;
+    object-fit: fill;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+footer {
+    background-color: #c5ad43;
+    text-align: center;
+    padding: 10px;
+    margin-top: 25px;
+    font-size: 15px;
+}
+footer li {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
